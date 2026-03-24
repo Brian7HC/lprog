@@ -1,0 +1,58 @@
+# ================================================
+#  BudgetLang Demo Program
+#  Monthly Budget for October 2024
+# ================================================
+
+print "========================================="
+print "   October 2024 Budget Tracker"
+print "========================================="
+
+# --- Step 1: Record all income ---
+print ""
+print "--- Recording Income ---"
+income salary 3000
+income freelance 500
+income cashback 45
+
+# --- Step 2: Set budget limits ---
+print ""
+print "--- Setting Budget Limits ---"
+limit food 400
+limit transport 200
+limit entertainment 150
+
+# --- Step 3: Record expenses ---
+print ""
+print "--- Recording Expenses ---"
+expense rent 1200
+expense food 280
+expense food 95
+expense transport 120
+expense utilities 85
+expense entertainment 60
+expense entertainment 100
+
+# --- Step 4: Set savings goal ---
+print ""
+print "--- Setting Savings Goal ---"
+goal 1000
+
+# --- Step 5: View individual totals ---
+print ""
+print "--- Financial Overview ---"
+show balance
+show income
+show expenses
+show category food
+show category rent
+
+# --- Step 6: Check goals and limits ---
+print ""
+print "--- Budget Checks ---"
+check goal
+check limits
+
+# --- Step 7: Full summary ---
+summary
+
+print "Budget analysis complete!"
